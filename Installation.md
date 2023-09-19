@@ -1,5 +1,3 @@
-# Installation
-
 ## Install the code
 
 Download the code, copy the folder 'bft' on your WordPress instalation/wp-contentplugins and follow 
