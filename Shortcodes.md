@@ -65,3 +65,22 @@
 		return $html;
 	}
 ```
+
+  ## Test yourself
+
+    Create a page, insert a shortcode block and put:
+
+```
+    [bft-shortcode-test]
+```
+			
+    Or:
+
+```
+    [bft-shortcode-test aditional_text="This is an aditional text"]The text inside de tags[/bft-shortcode-test]
+```
+
+  ![Backend Frontend Template: client side: shortcode complete example](https://moisesbarrachina.online/wp-content/uploads/2023/09/bft-screenshot-6.png)
+
+  Client side: shortcode results
+  ![Backend Frontend Template: client side: shortcode results](https://moisesbarrachina.online/wp-content/uploads/2023/09/bft-screenshot-7.png)
