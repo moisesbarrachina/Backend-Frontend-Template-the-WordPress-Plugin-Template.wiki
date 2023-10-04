@@ -1,5 +1,4 @@
-
-    It's easy create an manage shotcodes with BFT:
+  It's easy create an manage shotcodes with BFT:
 
   ## Defining a shortcode
     The shortcodes on BFT are defined on public -> class-your-plugin-admin -> shortcodes_init_plugin()
@@ -21,7 +20,7 @@
     The variables of the function are:
 
     * $atts: array with all the data specified on the shortcode
-    * $content: the content inside the two tags, if the shortcode uses a clossing tag
+    * $content: the content within the two tags, if the shortcode uses a clossing tag
     * $tag: the shotcode tag
 
   ## Shortcodes uses examples
@@ -50,8 +49,8 @@
 
 		$html_aux = "";
 
-		if (isset($atts["aditional_text"])) {
-			$html_aux .= "<h4>".esc_html($atts["aditional_text"])."</h4>";
+		if (isset($atts["additional_text"])) {
+			$html_aux .= "<h4>".esc_html($atts["additional_text"])."</h4>";
 		}
 
 		if (!is_null($content)) {
@@ -66,7 +65,7 @@
 	}
 ```
 
-  ## Test yourself
+  ## Try it for yourself
 
     Create a page, insert a shortcode block and put:
 
@@ -77,7 +76,7 @@
     Or:
 
 ```
-    [bft-shortcode-test aditional_text="This is an aditional text"]The text inside de tags[/bft-shortcode-test]
+    [bft-shortcode-test additional_text="This is an additional text"]The text inside de tags[/bft-shortcode-test]
 ```
 
   ![Backend Frontend Template: client side: shortcode complete example](https://moisesbarrachina.online/wp-content/uploads/2023/09/bft-screenshot-6.png)
