@@ -14,14 +14,6 @@
 4. /lib -> library, the internal BFT files are stored here
 5. /partials -> frontend files
 
-## BFT sub-folders
-
-1. /css -> CSS files
-2. /img -> images
-3. /js -> JavaScript files
-4. /lib -> library, the internal BFT files are stored here
-5. /partials -> frontend files
-
 ## BFT main files
 
 1. /includes/class-your-plugin.txt -> main class of the plugin
