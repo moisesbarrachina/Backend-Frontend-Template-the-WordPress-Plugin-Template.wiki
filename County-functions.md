@@ -17,4 +17,4 @@
 
   ## $this->country_code_name_get($country_code)
 
-    Returns a country name through the country code
+    Returns the country name through the country code
