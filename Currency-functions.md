@@ -1,4 +1,4 @@
-    Backend Frontend Template provides several functions about currencies:
+  Backend Frontend Template provides several functions about currencies:
 
   ## $this->currencies_array_get()
 
@@ -36,8 +36,8 @@
 
   ## $this->currency_symbol_get($currency_id)
 
-    Returns a currency symbol through the currency code
+    Returns the currency symbol through the currency code
 
   ## $this->currency_code_get($currency_id)
 
-    Returns a the ISO 4217 number through the currency id
+    Returns the ISO 4217 number through the currency id
